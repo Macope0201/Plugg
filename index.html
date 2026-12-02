@@ -114,6 +114,12 @@
     #textBlocks { grid-row: 3; margin-top: 10px; }
     #textStep2 > .actions { grid-row: 4; }
   }
+  /* Bred skärm: knapparna ligger utanför kortet, i den tomma ytan till höger, och följer med när man bläddrar */
+  @media (min-width: 1320px) {
+    #textStep2 { grid-template-columns: 1fr 0; grid-template-rows: auto auto auto; column-gap: 0; }
+    .textBtns { width: 240px; transform: translateX(calc(clamp(22px, 5vw, 48px) + 16px)); }
+    .textBtns button { height: auto; min-height: 40px; padding: 8px 14px; line-height: 1.25; }
+  }
   .ovRow { margin-bottom: 14px; }
   .ovHint { margin: 0 0 6px 2px; font-size: 14.5px; line-height: 1.4; color: #7B8A85; overflow-wrap: anywhere; }
   .hideSv .ovHint { display: none; }
