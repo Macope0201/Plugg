@@ -98,7 +98,8 @@
   /* Plugga text */
   .textHelp { margin: 0 0 14px; color: var(--muted); font-size: 15px; }
   #textSrc { height: 190px; min-height: 90px; line-height: 1.55; resize: vertical; overflow-y: auto; }   /* större från början, och du kan dra i hörnet för att ändra höjden */
-  .textTop { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+  .textTop { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; margin-bottom: 14px;
+    position: sticky; top: 0; z-index: 10; background: var(--card); padding: 10px 0 12px; border-bottom: 1px solid var(--border); }   /* följer med när man bläddrar ner */
   .textTop .textHelp { margin: 0; flex: 1 1 240px; }
   .textBtns { display: flex; flex-direction: column; gap: 8px; }
   .ovRow { margin-bottom: 14px; }
